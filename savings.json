@@ -1,0 +1,48 @@
+{
+  "goals": [
+    {
+      "id": 1,
+      "name": "New laptop",
+      "target": 150000.0,
+      "deadline": "2027-06-01",
+      "category": "Tech"
+    },
+    {
+      "id": 2,
+      "name": "Umrah trip",
+      "target": 400000.0,
+      "deadline": "2027-12-01",
+      "category": "Travel"
+    },
+    {
+      "id": 3,
+      "name": "Emergency fund",
+      "target": 100000.0,
+      "deadline": "2027-03-01",
+      "category": "Safety"
+    }
+  ],
+  "deposits": [
+    {
+      "id": 1,
+      "goal_id": 1,
+      "amount": 45000.0,
+      "date": "2026-11-01",
+      "note": "Salary saving"
+    },
+    {
+      "id": 2,
+      "goal_id": 1,
+      "amount": 15000.0,
+      "date": "2026-11-20",
+      "note": "Freelance payout"
+    },
+    {
+      "id": 3,
+      "goal_id": 3,
+      "amount": 20000.0,
+      "date": "2026-11-10",
+      "note": ""
+    }
+  ]
+}
